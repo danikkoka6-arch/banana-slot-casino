@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banana Slot Casino - 🍌 Игровой Автомат</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🍌 Banana Slot Casino</h1>
+            <p class="subtitle">Крутите барабаны и выигрывайте!</p>
+        </header>
+
+        <div class="game-stats">
+            <div class="stat">
+                <span class="label">Баланс:</span>
+                <span class="value" id="balance">1000</span> 💰
+            </div>
+            <div class="stat">
+                <span class="label">Ставка:</span>
+                <span class="value" id="bet-amount">10</span> 💰
+            </div>
+            <div class="stat">
+                <span class="label">Выигрыш:</span>
+                <span class="value" id="win-amount">0</span> 💰
+            </div>
+        </div>
+
+        <div class="bet-controls">
+            <button class="bet-btn" onclick="changeBet(-10)">➖ -10</button>
+            <button class="bet-btn" onclick="changeBet(-50)">➖ -50</button>
+            <button class="bet-btn" onclick="changeBet(10)">➕ +10</button>
+            <button class="bet-btn" onclick="changeBet(50)">➕ +50</button>
+        </div>
+
+        <div class="slot-machine">
+            <div class="reels">
+                <div class="reel" id="reel-0">
+                    <div class="reel-item">🍌</div>
+                    <div class="reel-item">🍎</div>
+                    <div class="reel-item">🍊</div>
+                    <div class="reel-item">🍋</div>
+                    <div class="reel-item">🍇</div>
+                    <div class="reel-item">⭐</div>
+                </div>
+                <div class="reel" id="reel-1">
+                    <div class="reel-item">🍌</div>
+                    <div class="reel-item">🍎</div>
+                    <div class="reel-item">🍊</div>
+                    <div class="reel-item">🍋</div>
+                    <div class="reel-item">🍇</div>
+                    <div class="reel-item">⭐</div>
+                </div>
+                <div class="reel" id="reel-2">
+                    <div class="reel-item">🍌</div>
+                    <div class="reel-item">🍎</div>
+                    <div class="reel-item">🍊</div>
+                    <div class="reel-item">🍋</div>
+                    <div class="reel-item">🍇</div>
+                    <div class="reel-item">⭐</div>
+                </div>
+            </div>
+        </div>
+
+        <button class="spin-button" id="spin-btn">КРУТИТЬ! 🎰</button>
+
+        <div class="result-message" id="result-msg"></div>
+
+        <div class="game-info">
+            <h3>Таблица выплат:</h3>
+            <ul>
+                <li>🍌🍌🍌 - Джекпот! x50 ставки</li>
+                <li>⭐⭐⭐ - Большой выигрыш! x30 ставки</li>
+                <li>Три одинаковых - x5 ставки</li>
+                <li>Две одинаковых - x2 ставки</li>
+                <li>Остальное - потеря ставки</li>
+            </ul>
+        </div>
+
+        <button class="reset-button" onclick="resetGame()">Сбросить игру</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
